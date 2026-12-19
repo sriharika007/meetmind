@@ -1,0 +1,8 @@
+{
+  "name": "MeetMind AI",
+  "description": "Personal meeting preparation agent powered by Hindsight Cloud long-term memory and Groq AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
